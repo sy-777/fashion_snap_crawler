@@ -1,0 +1,7 @@
+images/
+images_test/
+*.csv
+__pycache__/
+*.pyc
+.venv/
+.env
